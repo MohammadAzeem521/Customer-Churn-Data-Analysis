@@ -1,4 +1,15 @@
+## 🧰 Technology Stack
 
+| Technology | Purpose |
+|---|---|
+| Python | Data Cleaning, Data Preparation and EDA |
+| MySQL / SQL | Database Management, Data Validation and Business Analysis |
+| Microsoft Excel | Data Validation, Summary Analysis and Reporting |
+| Microsoft Power BI | Interactive Dashboard, DAX Measures and Data Visualization |
+
+### Project Workflow
+
+Dataset Preparation → Python Analysis → MySQL & SQL Business Analysis → Excel Reporting → Power BI Dashboard
 ## 📊 Power BI Dashboard — Detailed Visual Analysis
 
 The Power BI dashboard contains 15 analytical visuals designed to evaluate customer churn, subscription performance, customer demographics, support interactions, billing patterns, and monthly churn trends.
