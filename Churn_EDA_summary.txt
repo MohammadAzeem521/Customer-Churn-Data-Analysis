@@ -1,0 +1,17 @@
+
+CUSTOMER CHURN ANALYSIS REPORT
+================================
+
+Total Customers: 1,000,000
+Active Customers: 813,000
+Churned Customers: 187,000
+Overall Churn Rate: 18.70%
+
+HIGHEST CHURN CATEGORIES
+------------------------
+Contract Type: Month-to-Month
+Subscription Plan: Basic
+Age Group: 18-25
+Region: North
+
+Monthly Churn Peak: August 2026
